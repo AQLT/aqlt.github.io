@@ -1,0 +1,10 @@
+---
+title: "Analyse des séries temporelles avec {{< fa brands r-project >}}"
+lang: fr
+date: 06/18/2026 # Format: MM/DD/YYYY
+date-format: "MMM YYYY"
+image: "img/logo.png"
+---
+
+Site web associé à la formation : [{{< var a2026.ast.url >}}]({{< var a2026.ast.url >}}).
+
