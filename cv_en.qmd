@@ -30,13 +30,19 @@ for (i in 1:nrow(data)) {
 
 :::: {.columns}
 ::: {.column width="10%"}
-2020 -
+2020 - 2025
 :::
 ::: {.column width="90%"}
-**PhD Student at [EDGE](https://ed-edge.doctorat-bretagneloire.fr), Nantes Atlantique Economics and Management Laboratory ([LEMNA](https://lemna.univ-nantes.fr){target="_blank"})**.
+**PhD in Economics, Nantes Atlantique Economics and Management Laboratory ([LEMNA](https://lemna.univ-nantes.fr){target="_blank"})**.
 
 - Real-time detection of turning points: contribution of the use of asymmetric filters in business cycle analysis.  
-- Under the supervision of Olivier Darné (LEMNA) and Dominique Ladiray (Insee). 
+- Jury: Olivier DARNÉ (advisor, Nantes Université), 
+Dominique LADIRAY (advisor, Insee), 
+Catherine DOZ (rapporteur, Université Paris 1 Panthéon-Sorbonne), 
+Valérie MIGNON (rapporteur, Université Paris Nanterre),  
+Hamza BENNANI (Nantes Université), 
+Laurent FERRARA (SKEMA Business School), 
+Jean PALATE (National Bank of Belgium) 
 :::
 ::::
 
@@ -132,9 +138,6 @@ _[International Journal of Operational Research](https://www.inderscience.com/jh
 ### Interventions
 
 
-- {{< fa brands r-project >}} package `tvCoef`, implementing time-varying coefficients models has never been so easy (2023), [Workshop on Time Series Analysis and Statistical Disclosure Control Methods for Official Statistics](https://aqlt.github.io/slides/2023%20-%2012%20-%20OECD/Slides.pdf){target="_blank"}.
-
-- With Abbas R., Carnot N., Lequien M., Roux S., L'effet macro-économique de la transition bas carbone (2023), Séminaire D2E.
 
 - Manipuler les moyennes mobiles avec R et JDemetra+ (2023), [Rencontres R](https://aqlt.github.io/slides/2023%20-%2006%20-%20Rencontres%20R/Slides_rr.pdf){target="_blank"}.
 

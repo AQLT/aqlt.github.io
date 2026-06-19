@@ -34,7 +34,7 @@ for (i in 1:nrow(data)) {
 2020 - 2025
 :::
 ::: {.column width="90%"}
-**Doctorant à l'École Doctorale de Gestion et d'Economie ([EDGE](https://ed-edge.doctorat-bretagneloire.fr){target="_blank"}), Laboratoire d'Économie et de Management de Nantes Atlantique ([LEMNA](https://lemna.univ-nantes.fr){target="_blank"})**.
+**Thèse en Sciences économiques, Laboratoire d'Économie et de Management de Nantes Atlantique ([LEMNA](https://lemna.univ-nantes.fr){target="_blank"})**.
 
 - Intitulé : [Estimation en temps réel de la tendance-cycle à l'aide de moyennes mobiles : apports dans l'analyse conjoncturelle](https://theses.fr/s389661){target="_blank"}.  
 - Jury : Olivier DARNÉ (directeur, Nantes Université), 
