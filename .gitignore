@@ -9,3 +9,7 @@
 _site
 
 */en/robots.txt
+
+**/*.quarto_ipynb
+
+docs/
