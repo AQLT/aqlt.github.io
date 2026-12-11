@@ -1,9 +1,43 @@
-.body {
-  font-family: 'Fira Mono', monospace;
-}
 .nav-item {
   text-transform: uppercase;
 }
 div.column {
   word-wrap: break-word;
+}
+/* Le thème Litera met les <p> en Georgia : les puces sans <p> (listes
+   compactes) restaient dans la police système. On les aligne. */
+main li {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+/* CV : colonne des dates à largeur fixe, sans retour à la ligne
+   ("2025–2026" ou "Depuis 2027" restent sur une ligne). */
+.cv div.columns:has(> .cv-date) {
+  display: flex;
+}
+.cv div.column.cv-date {
+  flex: 0 0 auto;
+  width: 7.5em !important;
+  white-space: nowrap;
+}
+.cv div.column.cv-date + div.column {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto !important;
+}
+
+/* CV sur téléphone : la colonne des dates (10-15 % de la largeur) est trop
+   étroite, on place la date au-dessus de l'intitulé. */
+@media (max-width: 575.98px) {
+  .cv div.columns {
+    flex-direction: column;
+  }
+  .cv div.columns > div.column {
+    width: 100% !important;
+  }
+  .cv div.columns > div.column:first-child p {
+    margin-bottom: 0.1rem;
+    font-weight: 600;
+    color: #6c757d;
+  }
 }

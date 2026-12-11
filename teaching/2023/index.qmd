@@ -5,8 +5,11 @@ language:
 comments: false
 ---
 
+<!-- Fichier généré par R/enseignements.R depuis CV.xlsx (feuille Sessions) : ne pas modifier à la main. -->
+
 # 2023
 
-- Novembre 2023 : [Analyse de séries temporelles avec {{< fa brands r-project >}}](ast/) (Cepe)  ![](ast/img/logo.png){width="10%"}  
+- Novembre 2023 : [Analyse des séries temporelles avec {{< fa brands r-project >}}](ast/) (Cepe)  ![](ast/img/logo.png){width="10%"}
 
-- Novembre 2023 : [Désaisonnaliser une série temporelle](cvs/) (Cepe)  ![](cvs/img/logo.png){width="10%"}  
+- Novembre 2023 : [Désaisonnaliser une série temporelle](cvs/) (Cepe)  ![](cvs/img/logo.png){width="10%"}
+

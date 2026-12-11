@@ -5,9 +5,11 @@ language:
 comments: false
 ---
 
+<!-- Fichier généré par R/enseignements.R depuis CV.xlsx (feuille Sessions) : ne pas modifier à la main. -->
+
 # 2026
 
-- Juin 2026 : [Analyse de séries temporelles avec {{< fa brands r-project >}}](ast/) (Cepe)  ![](ast/img/logo.png){width="10%"}  
+- Décembre 2026 : [Analyse des séries temporelles avec {{< fa brands r-project >}}](cc/) (Cour des comptes)  ![](cc/img/logo.png){width="15%"}
 
-
+- Juin 2026 : [Analyse des séries temporelles avec {{< fa brands r-project >}}](ast/) (Cepe)  ![](ast/img/logo.png){width="10%"}
 

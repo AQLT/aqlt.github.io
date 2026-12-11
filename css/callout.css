@@ -1,11 +1,4 @@
-div.callout-resume.callout {
-  border-left-color: gray;
-  font-size: 10px;
-}
-.callout-resume.callout {
-  font-size: 8px;
-}
-
+/* Encadrés « Résumé » repliables du CV (classe .callout-resume, voir R/cv.R) */
 .callout-resume.callout-style-default {
   border-top: none;
   border-bottom: none;
@@ -13,7 +6,7 @@ div.callout-resume.callout {
   margin-top: -1rem; margin-bottom: 0;
 }
 div.callout-resume.callout-style-default > .callout-header {
-  background-color: #11ffee00;
+  background-color: transparent;
   border-left: none;
   text-align: right;
   font-size: 14px;
@@ -21,20 +14,36 @@ div.callout-resume.callout-style-default > .callout-header {
 
 .callout-resume.callout.callout-style-default div.callout-body {
   border-left: 3px solid gray;
-  padding-right:0;
-  text-align: justify;
-  text-justify: inter-word;
+  padding-right: 0;
+  text-align: left;
+  hyphens: auto;
   word-break: break-word;
   width: 85%;
   margin-left: 8%;
-  font-size: 12px;
-}
-.callout-resume.icon .callout-icon {
-  display: unset !important;
+  font-size: 15px;
+  line-height: 1.55;
 }
 
-.callout-resume.icon.callout-style-default div.callout-icon-container {
-  padding-top: 0.1em;
-  padding-right: 0.35em;
-  border-left-color: gray;
+/* CV : espacement identique entre toutes les références (28px), que la
+   référence ait un « Résumé » dépliable ou non. Le bouton Résumé (26px)
+   se place dans cet espace au lieu d'ajouter une ligne. */
+.cv main ul:not(.column ul):not(.callout ul) {
+  margin-bottom: 28px;
+}
+.cv main li:not(.callout li) > p:last-child {
+  margin-bottom: 0;
+}
+.cv main li:not(.column li):not(.callout li) + li {
+  margin-top: 28px;
+}
+.cv .callout-resume.callout.callout-style-default {
+  margin-top: -26px;
+}
+.cv div.callout-resume.callout-style-default > .callout-header,
+.cv div.callout-resume.callout-style-default > .callout-header * {
+  line-height: 21px;
+}
+.cv div.callout-resume.callout-style-default > .callout-header .callout-btn-toggle {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
 }

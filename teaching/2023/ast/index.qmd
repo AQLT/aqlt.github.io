@@ -1,9 +1,11 @@
 ---
-title: "Analyse des séries temporelles avec {{< fa brands r-project >}}"
+title: "Analyse des séries temporelles avec R"
 lang: fr
 date: 11/20/2023
 date-format: "MMM YYYY"
 image: "img/logo.png"
 ---
 
-Site web associé à la formation : [{{< var a2023.ast.url >}}]({{< var a2023.ast.url >}}).
+<!-- Fichier généré par R/enseignements.R depuis CV.xlsx (feuille Sessions) : ne pas modifier à la main. -->
+
+Site web associé à la formation : [https://aqlt.github.io/formation.2023.ast/](https://aqlt.github.io/formation.2023.ast/).

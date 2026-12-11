@@ -11,6 +11,12 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/alainqlt/
+    - icon: journal-text
+      text: HAL
+      href: https://cv.hal.science/aqlt
+    - icon: person-vcard
+      text: ORCID
+      href: https://orcid.org/0000-0001-7890-3857
     # - icon: twitter
     #   href: https://twitter.com/alainqlt/
 css: css/home.css
@@ -25,7 +31,7 @@ nis_fr <- Sys.getenv("QUARTO_PROFILE") != "fr"
 ```{r}
 #| echo: false
 #| eval: !expr nis_fr
-subtitle <- "INSEE, French civil servant"
+subtitle <- "Insee engineer (Insed)"
 ```
 
 ---

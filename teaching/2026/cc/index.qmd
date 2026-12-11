@@ -1,0 +1,11 @@
+---
+title: "Analyse des séries temporelles avec R"
+lang: fr
+date: 12/08/2026
+date-format: "MMM YYYY"
+image: "img/logo.png"
+---
+
+<!-- Fichier généré par R/enseignements.R depuis CV.xlsx (feuille Sessions) : ne pas modifier à la main. -->
+
+Site web associé à la formation : [https://aqlt.github.io/formation.2026.cc/](https://aqlt.github.io/formation.2026.cc/).

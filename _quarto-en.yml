@@ -2,7 +2,9 @@ project:
   output-dir: docs/en
 
 website:
-  description: "Personal website of Alain Quartier-la-Tente (AQLT), administrator of the Insee"
+  open-graph:
+    description: "Personal website of Alain Quartier-la-Tente (AQLT), Insee engineer (Insed)"
+  description: "Personal website of Alain Quartier-la-Tente (AQLT), Insee engineer (Insed)"
   navbar:
     # left:
     #   - href: index.qmd

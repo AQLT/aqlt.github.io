@@ -16,3 +16,7 @@ a2025:
     url: "https://aqlt.github.io/formation.2025.cvs/"
   ateliercvs:
     url: "https://aqlt.github.io/atelier.cvs.2025/"
+a2026:
+  ast:
+    url: "https://aqlt.github.io/formation.2026.ast/"
+

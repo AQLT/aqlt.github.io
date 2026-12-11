@@ -1,9 +1,11 @@
 ---
 title: "Atelier correction des variations saisonnières"
 lang: fr
-date: 08/18/2025 # Format: MM/DD/YYYY
+date: 08/18/2025
 date-format: "MMM YYYY"
 image: "img/logo.png"
 ---
 
-Site web associé à l'atelier : [{{< var a2025.ateliercvs.url >}}]({{< var a2025.ateliercvs.url >}}).
+<!-- Fichier généré par R/enseignements.R depuis CV.xlsx (feuille Sessions) : ne pas modifier à la main. -->
+
+Site web associé à l'atelier : [https://aqlt.github.io/atelier.cvs.2025/](https://aqlt.github.io/atelier.cvs.2025/).
