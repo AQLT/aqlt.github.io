@@ -1,0 +1,32 @@
+"Date","Date_en","Intitulé","Intitulé_en","Lieu","Lieu_en","Détails","Détails_en","Résumé","Summary"
+"2020 - 2025",,"Thèse en Sciences économiques, Laboratoire d'Économie et de Management de Nantes Atlantique ([LEMNA](https://lemna.univ-nantes.fr))","PhD in Economics, Nantes Atlantique Economics and Management Laboratory ([LEMNA](https://lemna.univ-nantes.fr))",,,"- Intitulé : [Estimation en temps réel de la tendance-cycle à l'aide de moyennes mobiles : apports dans l'analyse conjoncturelle](https://theses.fr/2025NANU3004).
+- Jury : Olivier DARNÉ (directeur, Nantes Université), 
+Dominique LADIRAY (co-encadrant, Insee), 
+Catherine DOZ (rapporteur, Université Paris 1 Panthéon-Sorbonne), 
+Valérie MIGNON (rapporteur, Université Paris Nanterre),  
+Hamza BENNANI (Nantes Université), 
+Laurent FERRARA (SKEMA Business School), 
+Jean PALATE (Banque Nationale de Belgique).","- Title: [Real-time trend-cycle estimation with moving averages: contributions to business cycle analysis](https://theses.fr/2025NANU3004).
+- Jury: Olivier DARNÉ (supervisor, Nantes Université), 
+Dominique LADIRAY (co-supervisor, Insee), 
+Catherine DOZ (reviewer, Université Paris 1 Panthéon-Sorbonne), 
+Valérie MIGNON (reviewer, Université Paris Nanterre),  
+Hamza BENNANI (Nantes Université), 
+Laurent FERRARA (SKEMA Business School), 
+Jean PALATE (National Bank of Belgium).","Les séries désaisonnalisées sont couramment utilisées pour l'analyse conjoncturelle et l'identification des points de retournement. 
+Toutefois, lorsqu'elles sont trop bruitées, un lissage supplémentaire est nécessaire pour extraire la tendance de court terme, appelée tendance-cycle, qui combine la tendance de long terme et les fluctuations cycliques de court terme. 
+Cette extraction repose généralement sur des moyennes mobiles symétriques. 
+Pour l'estimation en temps réel, en l'absence d'observations futures, il est toutefois nécessaire de s'appuyer sur des filtres asymétriques. 
+Cela entraîne retards dans la détection des points de retournement et  révisions au fur et à mesures que de nouvelles observations sont disponibles. 
+Cette thèse vise à préciser pourquoi et comment publier la tendance-cycle et les recommandations pour le faire.
+Différentes approches récentes de construction de moyennes mobiles asymétriques sont comparées, tant sur le plan théorique qu'empirique. 
+Deux extensions des filtres de Henderson et de Musgrave, classiquement utilisées pour l'estimation de la tendance-cycle, sont proposées :  1) réduction des révisions et délais dans la détection des points de retournement via une paramétrisation locale ; 2) intégration de régresseurs externes pour construire des filtres robustes à certains chocs. 
+Ces travaux s'accompagnent de deux paquets R, `rjd3filters` et `publishTC`, qui facilitent l'application des méthodes proposées, l'étude des propriétés des filtres, l'estimation de la tendance-cycle et leur mise en production.","Seasonally adjusted series are commonly used for business cycle analysis and turning point identification. However, when they are too noisy, additional smoothing is required to extract the short-term trend, known as the trend-cycle, which combines the long-term trend and short-term cyclical fluctuations. This extraction typically relies on symmetric moving averages. For real-time estimation, in the absence of future observations, it is necessary to use asymmetric filters. This leads to delays in turning point detection and revisions as new observations become available. This thesis aims to clarify why and how to publish the trend-cycle and provide recommendations for doing so.
+Different recent approaches to building asymmetric moving averages are compared, both theoretically and empirically. Two extensions of the Henderson and Musgrave filters, traditionally used for trend-cycle estimation, are proposed: 1) reduction of revisions and delays in turning point detection through local parameterization; 2) integration of external regressors to build filters robust to certain shocks.
+This work is accompanied by two R packages, `rjd3filters` and `publishTC`, which facilitate the application of the proposed methods, the study of filter properties, trend-cycle estimation, and their implementation in production."
+"2019 - 2021",,"École Nationale de la Statistique et de l'Administration Économique","National School of Statistics and Economic Administration","([ENSAE](https://www.ensae.fr)), voie Data Science, Statistique et Apprentissage","([ENSAE](https://www.ensae.fr/en))",,,,
+"2014 - 2015",,"Master 2 de statistique-économétrie, spécialité statistique publique, parcours études statistiques","Master of Science in statistics-econometrics, specialisation in official statistics and statistical studies","[ENSAI](http://ensai.fr) / [Université Rennes 1](https://math.univ-rennes.fr)","[ENSAI](https://ensai.fr) / [Université Rennes 1](https://math.univ-rennes.fr)",,,,
+"2013 - 2014",,"Licence Sciences des organisations et des marchés, mention économie appliquée","Bachelor of Economics in Science of organizations and markets, applied economics","[Université Paris-Dauphine](https://dauphine.psl.eu/formations/licences/economie-appliquee)","[Université Paris-Dauphine](https://dauphine.psl.eu/en)",,,,
+"2012 - 2014",,"École Nationale de la Statistique et de l'Analyse de l'Information","National School for Statistics and Information Analysis, France","([ENSAI](http://ensai.fr))","([ENSAI](http://ensai.fr/en))",,,,
+"2012 - 2013",,"Licence Sciences, technologies, santé, mention mathématiques","Bachelor of Science in Mathematics equivalent","[Université Rennes 1](https://math.univ-rennes.fr/licence-mention-mathematiques)",,,,,
+"2010 - 2012",,"Classes préparatoires aux grandes écoles, filière MPSI (Maths, Physique, Sciences de l'Ingénieur) puis MP* (Mathématiques Physique)","Post-secondary preparatory school in Mathematics, Physics and Computer Science (France's Grandes écoles)","option informatique, [Lycée Carnot](http://lyc21-carnot.ac-dijon.fr), Dijon","[Lycée Carnot](http://lyc21-carnot.ac-dijon.fr), Dijon",,,,
