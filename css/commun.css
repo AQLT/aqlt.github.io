@@ -4,11 +4,7 @@
 div.column {
   word-wrap: break-word;
 }
-/* Le thème Litera met les <p> en Georgia : les puces sans <p> (listes
-   compactes) restaient dans la police système. On les aligne. */
-main li {
-  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
-}
+/* Police des paragraphes et des puces : fixée dans css/theme.scss */
 
 /* CV : colonne des dates à largeur fixe, sans retour à la ligne
    ("2025–2026" ou "Depuis 2027" restent sur une ligne). */

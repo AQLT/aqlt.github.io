@@ -125,3 +125,26 @@ verifier_liens <- function(fichier = "CV.xlsx", delai = 15) {
   }
   invisible(data.frame(url = liens, statut = statut, row.names = NULL))
 }
+
+# Compare la version de Quarto installée avec celle fixée dans le workflow GitHub
+# (.github/workflows/publish.yml, ligne "version:") : avertit si elles diffèrent,
+# pour que le site en ligne soit généré comme la prévisualisation locale.
+verifier_version_quarto <- function(workflow = ".github/workflows/publish.yml") {
+  if (!file.exists(workflow)) return(invisible(NULL))
+  lignes <- readLines(workflow, warn = FALSE)
+  v_workflow <- sub(".*version:\\s*['\"]?([0-9.]+).*", "\\1",
+                    grep("^\\s*version:\\s*['\"]?[0-9]", lignes, value = TRUE)[1])
+  v_locale <- tryCatch(as.character(quarto::quarto_version()), error = function(e) NA)
+  if (is.na(v_workflow) || is.na(v_locale)) {
+    warning("Version de Quarto : comparaison impossible (locale = ", v_locale,
+            ", workflow = ", v_workflow, ").", call. = FALSE)
+  } else if (v_locale != v_workflow) {
+    warning(sprintf(paste0(
+      "Quarto local (%s) différent de la version du workflow GitHub (%s).\n",
+      "Si le rendu local vous convient, mettez 'version: %s' dans %s avant de pousser."),
+      v_locale, v_workflow, v_locale, workflow), call. = FALSE)
+  } else {
+    message("Quarto ", v_locale, " : même version en local et dans le workflow GitHub.")
+  }
+  invisible(c(locale = v_locale, workflow = v_workflow))
+}

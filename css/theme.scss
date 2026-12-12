@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+// Style du site fixé explicitement, pour qu'il ne change pas avec une nouvelle
+// version de Quarto (dont les valeurs par défaut du thème Litera peuvent évoluer).
+// Valeurs relevées sur le rendu avec Quarto 1.10.19.
+
+// Barre de navigation : fond blanc, liens gris, lien actif ou survolé en bleu
+$navbar-bg: #ffffff;
+$navbar-fg: #595959;
+$navbar-hl: #2e579e;
+
+// Police à empattements du texte (paragraphes et puces)
+$font-family-serif: Georgia, Cambria, "Times New Roman", Times, serif;
+
+/*-- scss:rules --*/
+p,
+main li {
+  font-family: $font-family-serif;
+}

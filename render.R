@@ -11,7 +11,9 @@ generer_enseignements()
 # 2. Export CSV des feuilles (suivi des modifications avec git)
 exporter_csv()
 
-# 3. Contrôles de cohérence et vérification des liens (avertissements seulement)
+# 3. Contrôles (avertissements seulement) : version de Quarto identique au workflow GitHub,
+#    cohérence des données, liens
+verifier_version_quarto()
 verifier_donnees()
 if (!identical(tolower(Sys.getenv("CV_VERIFIER_LIENS")), "false")) {
   verifier_liens()

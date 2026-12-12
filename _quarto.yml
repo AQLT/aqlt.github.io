@@ -19,7 +19,8 @@ website:
 
 format:
   html:
-    theme: Litera #Spacelab
+    # Thème en minuscules (avec "Litera", Quarto 1.11 ne l'appliquait plus) + réglages fixés dans css/theme.scss
+    theme: [litera, css/theme.scss]
     css: ["css/index.css", "css/commun.css", "css/callout.css"]
     toc: true
     link-external-newwindow: true
