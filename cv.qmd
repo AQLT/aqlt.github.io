@@ -35,6 +35,7 @@ Version web, avec les résumés des travaux : <https://aqlt.github.io/cv.html>
 :::
 
 ```{r}
+#| label: setup
 #| include: false
 source("R/cv.R")
 lang <- "fr"
@@ -43,6 +44,7 @@ lang <- "fr"
 ## {{< fa briefcase >}} Expérience professionnelle {#experience}
 
 ```{r}
+#| label: experience
 #| echo: false
 #| output: asis
 cv_experience(lang)
@@ -51,6 +53,7 @@ cv_experience(lang)
 ## {{< fa user-graduate >}} Formation {#formation}
 
 ```{r}
+#| label: formation
 #| echo: false
 #| output: asis
 cv_formation(lang)
@@ -61,6 +64,7 @@ cv_formation(lang)
 ### Publications
 
 ```{r}
+#| label: publications
 #| echo: false
 #| output: asis
 cv_publications(lang)
@@ -74,6 +78,7 @@ _[International Journal of Operational Research](https://www.inderscience.com/jh
 ### Interventions
 
 ```{r}
+#| label: interventions
 #| echo: false
 #| output: asis
 cv_interventions(lang)
@@ -82,6 +87,7 @@ cv_interventions(lang)
 ## {{< fa chalkboard-teacher >}} Enseignements {#enseignements}
 
 ```{r}
+#| label: enseignements
 #| echo: false
 #| output: asis
 cv_enseignements(lang)
@@ -90,6 +96,7 @@ cv_enseignements(lang)
 ## {{< fa globe-europe >}} Coopérations {#cooperations}
 
 ```{r}
+#| label: cooperations
 #| echo: false
 #| output: asis
 cv_cooperations(lang)

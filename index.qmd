@@ -23,12 +23,14 @@ css: css/home.css
 ---
 
 ```{r}
+#| label: sous-titre-fr
 #| echo: false
 subtitle <- "Ingénieur (Insed) de l'Insee"
 nis_fr <- Sys.getenv("QUARTO_PROFILE") != "fr"
 ```
 
 ```{r}
+#| label: sous-titre-en
 #| echo: false
 #| eval: !expr nis_fr
 subtitle <- "Insee engineer (Insed)"
@@ -40,6 +42,7 @@ subtitle: "`r subtitle`"
 
 
 ```{r}
+#| label: profil-actif
 #| echo: false
 #| eval: false
 Sys.getenv("QUARTO_PROFILE") 
