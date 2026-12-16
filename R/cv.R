@@ -91,9 +91,16 @@ cv_resume <- function(texte, lang) {
   cat(":::\n\n")
 }
 
+# Détails éventuels (liste à puces en markdown) sous l'intitulé du poste ou du diplôme
+cv_avec_details <- function(texte, details) {
+  if (is.null(details)) return(texte)
+  ifelse(is.na(details), texte, paste0(texte, "\n\n", details))
+}
+
 cv_experience <- function(lang = "fr") {
   d <- cv_lire("Experience")
   texte <- cv_intitule_lieu(cv_col(d, "Intitulé", lang), cv_col(d, "Lieu", lang))
+  texte <- cv_avec_details(texte, cv_col(d, "Détails", lang))
   date <- cv_date(cv_col(d, "Date", lang), lang)
   for (i in seq_len(nrow(d))) cv_ligne(date[i], texte[i])
 }
@@ -101,12 +108,11 @@ cv_experience <- function(lang = "fr") {
 cv_formation <- function(lang = "fr") {
   d <- cv_lire("Formations")
   texte <- cv_intitule_lieu(cv_col(d, "Intitulé", lang), cv_col(d, "Lieu", lang))
-  details <- cv_col(d, "Détails", lang)
+  texte <- cv_avec_details(texte, cv_col(d, "Détails", lang))
   resume <- if (lang == "en") d$Summary else d$Résumé
   date <- cv_date(cv_col(d, "Date", lang), lang)
   for (i in seq_len(nrow(d))) {
-    droite <- if (is.na(details[i])) texte[i] else paste0(texte[i], "\n\n", details[i])
-    cv_ligne(date[i], droite)
+    cv_ligne(date[i], texte[i])
     cv_resume(resume[i], lang)
   }
 }
@@ -127,13 +133,26 @@ cv_publications <- function(lang = "fr") {
   }
 }
 
+# Taille du public (colonne Audience, facultative) : "JSM (~4 700 participants)",
+# ou "Joint Statistical Meetings (JSM, ~4 700 participants)" si le lieu finit par un sigle
+cv_audience <- function(lieu, audience, lang = "fr") {
+  if (is.null(audience)) return(lieu)
+  n <- formatC(audience, format = "d", big.mark = if (lang == "en") "," else "\u00a0")
+  public <- sprintf("~%s participants", n)
+  ifelse(is.na(audience), lieu,
+         ifelse(grepl("\\)$", lieu),
+                paste0(sub("\\)$", "", lieu), ", ", public, ")"),
+                sprintf("%s (%s)", lieu, public)))
+}
+
 # Les présentations d'un même titre sont regroupées sur une ligne,
 # avec la liste des lieux (liés à leur url) dans l'ordre chronologique.
 cv_interventions <- function(lang = "fr") {
   d <- cv_lire("Interventions")
   d$titre <- trimws(cv_col(d, "Titre", lang))
   d$auteurs <- cv_col(d, "Auteurs", lang)
-  d$lieu <- ifelse(is.na(d$url), d$Lieu, sprintf("[%s](%s)", d$Lieu, d$url))
+  d$lieu <- cv_audience(d$Lieu, d$Audience, lang)
+  d$lieu <- ifelse(is.na(d$url), d$lieu, sprintf("[%s](%s)", d$lieu, d$url))
   d$date <- d$Annee * 100 + d$Mois
   groupes <- split(d, d$titre)
   groupes <- groupes[order(-sapply(groupes, function(g) max(g$date)))]
@@ -159,6 +178,9 @@ cv_enseignements <- function(lang = "fr") {
 
 cv_cooperations <- function(lang = "fr") {
   d <- cv_lire("Cooperations")
+  # Plus récentes d'abord (année de début), l'ordre du fichier départageant les ex aequo
+  debut <- as.numeric(substr(trimws(d$Année), 1, 4))
+  d <- d[order(-debut, seq_len(nrow(d))), ]
   lieu <- cv_col(d, "Lieu", lang, en = "Lien_en")
   descriptif <- cv_point(cv_col(d, "Descriptif", lang))
   for (i in seq_len(nrow(d))) {

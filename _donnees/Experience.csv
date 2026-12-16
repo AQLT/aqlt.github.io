@@ -1,11 +1,21 @@
-"Date","Intitulé","Intitulé_en","Lieu","Lieu_en","Date_en"
-"2027-","Chef du bureau Comptes nationaux des administrations publiques","Head of the National Accounts Office for Public Administrations","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,
-"2025-2026","Adjoint au chef du bureau Comptes nationaux des administrations publiques","Deputy Head of the National Accounts Office for Public Administrations","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,
-"2024-2025","Chef de secteur Synthèse, tableaux des opérations financières et dette publique","Head of the Summary, Financial Transactions and Public Debt Tables sector","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,
-"2021-2024","Chargé d'études macroéconomiques","Data economist","[Insee](https://www.insee.fr), Paris",,
+"Date","Intitulé","Intitulé_en","Lieu","Lieu_en","Date_en","Détails","Détails_en"
+"2027-","Chef du bureau Comptes nationaux des administrations publiques","Head of the National Accounts Office for Public Administrations","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,,,
+"2025-2026","Adjoint au chef du bureau Comptes nationaux des administrations publiques","Deputy Head of the National Accounts Office for Public Administrations","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,,"- Coordination de la production du bureau (24 personnes) et des échanges avec l'extérieur (notamment Insee, DG Trésor, Banque de France, AFT)
+- Pilotage du projet de sortie de SAS (formation, accompagnement au changement…)","- Coordination of the office's production (24 people) and of exchanges with external partners (notably Insee, DG Treasury, Banque de France, AFT)
+- Leading the project to phase out SAS (training, change management…)"
+"2024-2025","Chef de secteur Synthèse, tableaux des opérations financières et dette publique","Head of the Summary, Financial Transactions and Public Debt Tables sector","[DGFIP](https://www.economie.gouv.fr/dgfip), Paris",,,"- Encadrement d'un secteur de 4 personnes, responsable de l'élaboration de la dette annuelle et trimestrielle des administrations publiques (en particulier dette maastrichtienne)
+- Référent méthodologique sur le calcul de la dette en comptabilité nationale","- Head of a 4-person team in charge of the annual and quarterly general government debt (in particular Maastricht debt)
+- Methodological referent on debt measurement in national accounts"
+"2021-2024","Chargé d'études macroéconomiques","Data economist","[Insee](https://www.insee.fr), Paris",,,"- Responsable du modèle macroéconométrique Mésange (co-développé par la DG Trésor et l'Insee)
+- Études sur l'environnement et la macroéconomie (modèles à coefficients variables, détection en temps réel des points de retournement…), participation à des chaires de recherche","- In charge of the Mésange macroeconometric model (co-developed by the DG Treasury and Insee)
+- Studies on the environment and macroeconomics (time-varying coefficient models, real-time detection of turning points…), participation in research chairs"
 "Été
-2020","Stagiaire dans la cellule Recherche et Développement","Intern at the division Research and Development","[NBB](https://www.nbb.be/fr) (National Bank of Belgium), Belgique","[NBB](https://www.nbb.be/fr) (National Bank of Belgium), Belgium","Summer 2020"
-"2017 - 2019","Méthodologue sur les corrections des variations saisonnières","Methodologist on Seasonal and Working Day Adjustments (SA-WDA)","[Insee](https://www.insee.fr), Paris",,
-"2015 - 2017","Responsable du suivi de l'activité conjoncturelle dans l'industrie","Short-term economic analysis officer in the manufacturing industry","[Insee](https://www.insee.fr), Paris",,
+2020","Stagiaire dans la cellule Recherche et Développement","Intern at the division Research and Development","[NBB](https://www.nbb.be/fr) (National Bank of Belgium), Belgique","[NBB](https://www.nbb.be/fr) (National Bank of Belgium), Belgium","Summer 2020",,
+"2017 - 2019","Méthodologue sur les corrections des variations saisonnières","Methodologist on Seasonal and Working Day Adjustments (SA-WDA)","[Insee](https://www.insee.fr), Paris",,,"- Formations sur les CVS (~70 personnes, 100 heures) et appui aux producteurs de séries désaisonnalisées
+- Membre du centre d'excellence européen sur l'ajustement saisonnier (SACE) : réflexions méthodologiques, développement et maintenance de packages R autour de JDemetra+","- Training on seasonal adjustment (~70 people, 100 hours) and support to producers of seasonally adjusted series
+- Member of the European Seasonal Adjustment Centre of Excellence (SACE): methodological work, development and maintenance of R packages around JDemetra+"
+"2015 - 2017","Responsable du suivi de l'activité conjoncturelle dans l'industrie","Short-term economic analysis officer in the manufacturing industry","[Insee](https://www.insee.fr), Paris",,,"- Gestion de deux enquêtes de conjoncture (~90 publications en français et en anglais) et participation aux Notes de conjoncture
+- Rénovation des méthodes de prévision, des CVS et des chaînes de production","- In charge of two business tendency surveys (~90 publications in French and English) and contributions to the Conjoncture in France
+- Overhaul of forecasting methods, seasonal adjustment and production processes"
 "Été
-2013","Stagiaire dans le service des relations internationales","Intern research officer at the International Relations Department"," [INE](https://www.ine.es) (Instituto Nacional de Estadística), Espagne"," [INE](https://www.ine.es) (Instituto Nacional de Estadística), Spain","Summer 2013"
+2013","Stagiaire dans le service des relations internationales","Intern research officer at the International Relations Department"," [INE](https://www.ine.es) (Instituto Nacional de Estadística), Espagne"," [INE](https://www.ine.es) (Instituto Nacional de Estadística), Spain","Summer 2013",,

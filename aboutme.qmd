@@ -2,6 +2,74 @@
 title: "About me"
 ---
 
-![](/img/construction3.jpg)
+::: {.content-visible when-profile="fr"}
 
-![](/img/construction2.jpg)
+## Parcours
+
+Depuis janvier 2027, je suis **chef du bureau Comptes nationaux des administrations publiques** de la DGFiP (2FCE-1C).
+En étroite collaboration avec l'Insee, ce bureau élabore les comptes nationaux annuels et trimestriels des administrations publiques (État, collectivités locales, sécurité sociale, hôpitaux publics…), qui permettent d'estimer le déficit et la dette publics, et participe à la préparation des notifications de finances publiques adressées à la Commission européenne.
+
+J'encadre les travaux de production du bureau et coordonne les échanges avec les autres bureaux, internes et externes à la DGFiP.
+J'ai également piloté la migration du bureau de SAS vers R (sécurisation des processus, formation…).
+
+J'ai auparavant été l'adjoint du chef de ce bureau (2025–2026) et le chef de son secteur des tableaux des opérations financières et de la dette publique (2024–2025).
+
+Au cours de mes précédentes fonctions à l'Insee, je me suis spécialisé dans la méthodologie de l'analyse des séries temporelles macroéconomiques.
+Cet intérêt m'a conduit à réaliser une thèse sur des méthodes de lissage des séries temporelles, à animer des formations et à effectuer plusieurs coopérations internationales (désaisonnalisation, modèles de prévision, comptes nationaux).
+
+Passionné par l'écosystème {{< fa brands r-project >}}, j'ai développé et maintiens de nombreux packages spécialisés et interviens régulièrement lors de conférences.
+Le détail figure dans mon [CV](cv.qmd).
+
+## Compétences
+
+- **Informatique** : {{< fa brands r-project >}}, JDemetra+, SAS, {{< fa brands git-alt >}} Git, {{< fa brands python >}} Python, {{< fa brands java >}} Java, C++.
+- **Rédaction et publication** : $\LaTeX$, {{< fa brands markdown >}} Markdown, {{< fa brands css3-alt >}} CSS.
+- **Langues** : français (langue maternelle), espagnol (bilingue), anglais (courant).
+
+## Packages {{< fa brands r-project >}} {#packages}
+
+Développement et maintenance de packages R autour de l'analyse des séries temporelles, principalement de la désaisonnalisation :
+
+- **Autour de JDemetra+ 2** : [RJDemetra](https://github.com/jdemetra/rjdemetra) (interface R de JDemetra+), [rjwsacruncher](https://github.com/AQLT/rjwsacruncher), [ggdemetra](https://github.com/AQLT/ggdemetra), [rjdqa](https://github.com/AQLT/rjdqa), [rjdmarkdown](https://github.com/AQLT/rjdmarkdown).
+- **Autour de JDemetra+ 3** ([rjdverse](https://github.com/rjdverse)) : [rjd3toolkit](https://github.com/rjdverse/rjd3toolkit), [rjd3x13](https://github.com/rjdverse/rjd3x13), [rjd3tramoseats](https://github.com/rjdverse/rjd3tramoseats), [rjd3workspace](https://github.com/rjdverse/rjd3workspace), [rjd3x11plus](https://github.com/rjdverse/rjd3x11plus), [rjd3filters](https://github.com/rjdverse/rjd3filters), [rjd3report](https://github.com/AQLT/rjd3report), [ggdemetra3](https://github.com/AQLT/ggdemetra3), [fable.rjd3](https://github.com/AQLT/fable.rjd3) (modèles de JDemetra+ 3 dans l'écosystème fable), [rjd3bridge](https://github.com/AQLT/rjd3bridge) (passerelle entre RJDemetra et rjd3).
+- **Tendance-cycle et prévision** : [publishTC](https://github.com/AQLT/publishTC) (publication de la tendance-cycle), [tvCoef](https://github.com/InseeFrLab/tvCoef) (régressions à coefficients variables dans le temps).
+- **Comptabilité nationale** : [chainlink](https://github.com/AQLT/chainlink) (indices chaînés de prix et de volume, contributions à la croissance).
+- **Autres outils** : [AQLThemes](https://github.com/AQLT/AQLThemes) (extension Quarto pour des présentations Beamer et reveal.js).
+
+:::
+
+::: {.content-visible when-profile="en"}
+
+## Background
+
+Since January 2027, I have been **head of the National Accounts Office for Public Administrations** at the DGFiP (2FCE-1C).
+In close collaboration with Insee, this office produces the annual and quarterly national accounts of public administrations (central government, local authorities, social security, public hospitals…), which are used to estimate the public deficit and debt, and contributes to the government finance notifications sent to the European Commission.
+
+I supervise the office's production work and coordinate exchanges with other offices, inside and outside the DGFiP.
+I also led the office's migration from SAS to R (securing processes, training…).
+
+I was previously the office's deputy head (2025–2026) and head of its financial transactions and public debt tables sector (2024–2025).
+
+In my previous positions at Insee, I specialised in the methodology of macroeconomic time series analysis.
+This led me to write a PhD thesis on time series smoothing methods, to give training courses and to carry out several international cooperation missions (seasonal adjustment, forecasting models, national accounts).
+
+Passionate about the {{< fa brands r-project >}} ecosystem, I have developed and maintain many specialised packages and regularly speak at conferences.
+Details are in my [CV](cv_en.qmd).
+
+## Skills
+
+- **IT**: {{< fa brands r-project >}}, JDemetra+, SAS, {{< fa brands git-alt >}} Git, {{< fa brands python >}} Python, {{< fa brands java >}} Java, C++.
+- **Writing and publishing**: $\LaTeX$, {{< fa brands markdown >}} Markdown, {{< fa brands css3-alt >}} CSS.
+- **Languages**: French (native), Spanish (bilingual), English (fluent).
+
+## {{< fa brands r-project >}} packages {#r-packages}
+
+Development and maintenance of R packages for time series analysis, mainly seasonal adjustment:
+
+- **Around JDemetra+ 2**: [RJDemetra](https://github.com/jdemetra/rjdemetra) (R interface to JDemetra+), [rjwsacruncher](https://github.com/AQLT/rjwsacruncher), [ggdemetra](https://github.com/AQLT/ggdemetra), [rjdqa](https://github.com/AQLT/rjdqa), [rjdmarkdown](https://github.com/AQLT/rjdmarkdown).
+- **Around JDemetra+ 3** ([rjdverse](https://github.com/rjdverse)): [rjd3toolkit](https://github.com/rjdverse/rjd3toolkit), [rjd3x13](https://github.com/rjdverse/rjd3x13), [rjd3tramoseats](https://github.com/rjdverse/rjd3tramoseats), [rjd3workspace](https://github.com/rjdverse/rjd3workspace), [rjd3x11plus](https://github.com/rjdverse/rjd3x11plus), [rjd3filters](https://github.com/rjdverse/rjd3filters), [rjd3report](https://github.com/AQLT/rjd3report), [ggdemetra3](https://github.com/AQLT/ggdemetra3), [fable.rjd3](https://github.com/AQLT/fable.rjd3) (JDemetra+ 3 models in the fable framework), [rjd3bridge](https://github.com/AQLT/rjd3bridge) (bridge between RJDemetra and rjd3).
+- **Trend-cycle and forecasting**: [publishTC](https://github.com/AQLT/publishTC) (publishing the trend-cycle), [tvCoef](https://github.com/InseeFrLab/tvCoef) (time-varying coefficient regressions).
+- **National accounts**: [chainlink](https://github.com/AQLT/chainlink) (chain-linked price and volume indices, contributions to growth).
+- **Other tools**: [AQLThemes](https://github.com/AQLT/AQLThemes) (Quarto extension for Beamer and reveal.js presentations).
+
+:::

@@ -25,7 +25,7 @@ css: css/home.css
 ```{r}
 #| label: sous-titre-fr
 #| echo: false
-subtitle <- "Ingénieur (Insed) de l'Insee"
+subtitle <- "Chef du bureau Comptes nationaux des administrations publiques (DGFiP)<br>Ingénieur (Insed) de l'Insee"
 nis_fr <- Sys.getenv("QUARTO_PROFILE") != "fr"
 ```
 
@@ -33,7 +33,7 @@ nis_fr <- Sys.getenv("QUARTO_PROFILE") != "fr"
 #| label: sous-titre-en
 #| echo: false
 #| eval: !expr nis_fr
-subtitle <- "Insee engineer (Insed)"
+subtitle <- "Head of the National Accounts Office for Public Administrations (DGFiP)<br>Insee engineer (Insed)"
 ```
 
 ---

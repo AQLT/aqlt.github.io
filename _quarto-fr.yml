@@ -24,3 +24,7 @@ website:
 
 lang: fr
 
+
+# Espaces insécables de la typographie française (HTML et PDF Typst)
+filters:
+  - filtres/espaces-fr.lua
