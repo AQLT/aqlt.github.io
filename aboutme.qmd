@@ -15,7 +15,7 @@ J'ai également piloté la migration du bureau de SAS vers R (sécurisation des 
 J'ai auparavant été l'adjoint du chef de ce bureau (2025–2026) et le chef de son secteur des tableaux des opérations financières et de la dette publique (2024–2025).
 
 Au cours de mes précédentes fonctions à l'Insee, je me suis spécialisé dans la méthodologie de l'analyse des séries temporelles macroéconomiques.
-Cet intérêt m'a conduit à réaliser une thèse sur des méthodes de lissage des séries temporelles, à animer des formations et à effectuer plusieurs coopérations internationales (désaisonnalisation, modèles de prévision, comptes nationaux).
+Cet intérêt m'a conduit à soutenir en 2025 une thèse de doctorat en sciences économiques (Nantes Université) sur des méthodes de lissage des séries temporelles, à animer des formations et à effectuer plusieurs coopérations internationales (désaisonnalisation, modèles de prévision, comptes nationaux).
 
 Passionné par l'écosystème {{< fa brands r-project >}}, j'ai développé et maintiens de nombreux packages spécialisés et interviens régulièrement lors de conférences.
 Le détail figure dans mon [CV](cv.qmd).
@@ -51,7 +51,7 @@ I also led the office's migration from SAS to R (securing processes, training…
 I was previously the office's deputy head (2025–2026) and head of its financial transactions and public debt tables sector (2024–2025).
 
 In my previous positions at Insee, I specialised in the methodology of macroeconomic time series analysis.
-This led me to write a PhD thesis on time series smoothing methods, to give training courses and to carry out several international cooperation missions (seasonal adjustment, forecasting models, national accounts).
+This led me to complete a PhD in economics (Nantes Université, 2025) on time series smoothing methods, to give training courses and to carry out several international cooperation missions (seasonal adjustment, forecasting models, national accounts).
 
 Passionate about the {{< fa brands r-project >}} ecosystem, I have developed and maintain many specialised packages and regularly speak at conferences.
 Details are in my [CV](cv_en.qmd).
