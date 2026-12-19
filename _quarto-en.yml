@@ -6,6 +6,8 @@ website:
     description: "Personal website of Alain Quartier-la-Tente (AQLT), Insee engineer (Insed)"
   description: "Personal website of Alain Quartier-la-Tente (AQLT), Insee engineer (Insed)"
   navbar:
+    # Barre jamais repliée : sur mobile, seules les icônes restent (voir css/commun.css)
+    collapse: false
     # left:
     #   - href: index.qmd
     #     text: Home
@@ -13,12 +15,16 @@ website:
     right:
       - href: aboutme.qmd
         text: About me
+        icon: person
       - href: cv_en.qmd
         text: CV
+        icon: file-earmark-text
       - href: teaching/index.qmd
         text: Teaching
+        icon: mortarboard
       - href: blog/index.qmd
         text: Blog
+        icon: pencil-square
       - href: ../
         text: FR
         icon: translate

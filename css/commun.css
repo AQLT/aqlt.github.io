@@ -37,3 +37,32 @@ div.column {
     color: #6c757d;
   }
 }
+
+/* Barre de navigation sur mobile (jamais repliée, cf. `collapse: false`) :
+   seules les icônes restent, sauf pour le CV qui garde son libellé.
+   Les libellés masqués restent lus par les lecteurs d'écran. */
+@media (max-width: 575.98px) {
+  .navbar .nav-link {
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+  }
+  .navbar .nav-link .bi {
+    font-size: 1.15rem;
+  }
+  .navbar .nav-link .menu-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .navbar .nav-link[href$="cv.html"] .menu-text,
+  .navbar .nav-link[href$="cv_en.html"] .menu-text {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+  }
+}

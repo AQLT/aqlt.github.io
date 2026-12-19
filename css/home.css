@@ -1,4 +1,10 @@
 .quarto-title .title, .subtitle{
-  text-transform: uppercase;
   text-align: center;
+}
+/* Nom en majuscules ; sous-titre (poste puis statut) en casse normale */
+.quarto-title .title{
+  text-transform: uppercase;
+}
+.subtitle .statut{
+  font-size: 0.8em;
 }

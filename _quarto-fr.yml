@@ -5,6 +5,8 @@ website:
   open-graph:
     description: "Site personnel d'Alain Quartier-la-Tente (AQLT), ingénieur (Insed) de l'Insee"
   navbar:
+    # Barre jamais repliée : sur mobile, seules les icônes restent (voir css/commun.css)
+    collapse: false
     # left:
     #   - href: index.qmd
     #     text: Home
@@ -12,12 +14,16 @@ website:
     right:
       - href: aboutme.qmd
         text: About me
+        icon: person
       - href: cv.qmd
         text: CV
+        icon: file-earmark-text
       - href: teaching/index.qmd
         text: Enseignement
+        icon: mortarboard
       - href: blog/index.qmd
         text: Blog
+        icon: pencil-square
       - href: ../en
         text: EN
         icon: translate
